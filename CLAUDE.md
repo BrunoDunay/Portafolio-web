@@ -27,3 +27,8 @@
 - Enlace a la tarjeta digital (tarjeta-bruno-dunay.vercel.app): en el inicio es una tarjetita de presentación (carbón con engrane y línea azul) junto a la píldora "Available", que al pasar el cursor se endereza y voltea a "Open card" (5 nov 2026; antes era un tercer botón que hacía dos filas). También hay fila en Contacto.
 - El correo del portafolio es brunodunay@outlook.com (la tarjeta usa cesardunah@gmail.com: pendiente que Bruno elija uno).
 - `referencia/`: videos de referencia de terceros, fuera de git.
+- **Logik Marketing (8 dic 2026):** primer proyecto de `development-projects.ts` (cliente con contrato firmado). Capturas en
+  `public/projects/mockups/logik/` (10, 1440×810, tomadas del sitio publicado con Playwright y sin barra de desplazamiento).
+  Sin `quality` (solo 10 pruebas y sin CI) ni GitHub (el repo `BrunoDunay/Logik` es privado). **Pendiente:** cuando
+  `logikmkt.com` apunte al sitio nuevo, cambiar `website` de `https://logik-marketing.vercel.app/` a `https://www.logikmkt.com/`.
+  No está en `FEATURED` del inicio.

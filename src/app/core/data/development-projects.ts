@@ -2,6 +2,56 @@ import { DevelopmentProject } from "../interfaces/development-project";
 
 export const DEVELOPMENT_PROJECTS: DevelopmentProject[] = [
   {
+    id: "logik",
+    slug: "logik-marketing",
+    title: "Logik Marketing Website",
+    type: "Client Website",
+    shortDescription:
+      "New website for a digital marketing agency in Aguascalientes: campaign results drawn as charts, an Instagram-style showcase of their clients' posts, packages, videos and a WhatsApp contact form.",
+    problem:
+      "Logik Marketing runs social media and ads for more than 70 brands, but its Wix site used a different style in every section, hid prices inside images and had no way to show the agency's own work or results.",
+    solution:
+      "Pitched the redesign with a working prototype and closed the contract. Built in Angular with server rendering on an Express API and PostgreSQL, with a panel to edit every section. The logo builds itself on load, campaign results are charts drawn in code, client posts and brand manuals are browsed like Instagram, and every contact button opens WhatsApp with a ready message. Delivered as a static build that the agency hosts on its own domain.",
+    technologies: [
+      "Angular",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "JWT",
+      "SEO"
+    ],
+    cover: "assets/projects/logik/cover.webp",
+    logo: "/projects/cards/logik.webp",
+    preview: "/projects/previews/logik.webp",
+    gallery: [
+      "projects/mockups/logik/ss1.webp",
+      "projects/mockups/logik/ss2.webp",
+      "projects/mockups/logik/ss3.webp",
+      "projects/mockups/logik/ss4.webp",
+      "projects/mockups/logik/ss5.webp",
+      "projects/mockups/logik/ss6.webp",
+      "projects/mockups/logik/ss7.webp",
+      "projects/mockups/logik/ss8.webp",
+      "projects/mockups/logik/ss9.webp",
+      "projects/mockups/logik/ss10.webp"
+    ],
+    card: {
+      background: "radial-gradient(90% 110% at 85% 0%, rgba(254,95,146,.45), transparent 60%), linear-gradient(135deg, #1a1416, #2a1a20)",
+      image: "/projects/cards/logik.webp",
+      tint: "#fe5f92"
+    },
+    brand: {
+      primary: "#fe5f92",
+      secondary: "#f9b5cf",
+      light: "#f8f4f3",
+      accent: "#4a4a4a",
+      dark: "#141012"
+    },
+    website: "https://logik-marketing.vercel.app/",
+    github: ""
+  },
+  {
     id: "uia",
     slug: "universidad-internacional",
     title: "Universidad Internacional Website",
