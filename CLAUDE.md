@@ -31,4 +31,5 @@
   `public/projects/mockups/logik/` (10, 1440×810, tomadas del sitio publicado con Playwright y sin barra de desplazamiento).
   Sin `quality` (solo 10 pruebas y sin CI) ni GitHub (el repo `BrunoDunay/Logik` es privado). **Pendiente:** cuando
   `logikmkt.com` apunte al sitio nuevo, cambiar `website` de `https://logik-marketing.vercel.app/` a `https://www.logikmkt.com/`.
-  No está en `FEATURED` del inicio.
+  No está en `FEATURED` del inicio. Tarjeta: fondo blanco con el logo oscuro y **sin `preview`** (Bruno no quiere la landing
+  en la tarjeta; es la excepción a "al agregar un proyecto, sacar también su preview").

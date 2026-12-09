@@ -23,7 +23,6 @@ export const DEVELOPMENT_PROJECTS: DevelopmentProject[] = [
     ],
     cover: "assets/projects/logik/cover.webp",
     logo: "/projects/cards/logik.webp",
-    preview: "/projects/previews/logik.webp",
     gallery: [
       "projects/mockups/logik/ss1.webp",
       "projects/mockups/logik/ss2.webp",
@@ -37,7 +36,7 @@ export const DEVELOPMENT_PROJECTS: DevelopmentProject[] = [
       "projects/mockups/logik/ss10.webp"
     ],
     card: {
-      background: "radial-gradient(90% 110% at 85% 0%, rgba(254,95,146,.45), transparent 60%), linear-gradient(135deg, #1a1416, #2a1a20)",
+      background: "#ffffff",
       image: "/projects/cards/logik.webp",
       tint: "#fe5f92"
     },
