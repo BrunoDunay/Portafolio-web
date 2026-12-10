@@ -5,24 +5,25 @@ export const DEVELOPMENT_PROJECTS: DevelopmentProject[] = [
     id: "logik",
     slug: "logik-marketing",
     title: "Logik Marketing Website",
-    type: "Client Website",
+    type: "Client Website · In Production",
     shortDescription:
-      "New website for a digital marketing agency in Aguascalientes: campaign results drawn as charts, an Instagram-style showcase of their clients' posts, packages, videos and a WhatsApp contact form.",
+      "Live website of a digital marketing agency in Aguascalientes: campaign results as charts, 90 real client posts browsed like Instagram, brand manuals, packages, videos and meetings booked on WhatsApp.",
     problem:
       "Logik Marketing runs social media and ads for more than 70 brands, but its Wix site used a different style in every section, hid prices inside images and had no way to show the agency's own work or results.",
     solution:
-      "Pitched the redesign with a working prototype and closed the contract. Built in Angular with server rendering on an Express API and PostgreSQL, with a panel to edit every section. The logo builds itself on load, campaign results are charts drawn in code, client posts and brand manuals are browsed like Instagram, and every contact button opens WhatsApp with a ready message. Delivered as a static build that the agency hosts on its own domain.",
+      "Pitched the redesign with a working prototype and closed the contract. The agency reviewed every round on a live preview with an admin panel (Express API and PostgreSQL) while we loaded their real material: client campaign results drawn as charts in code, 90 Instagram and Facebook posts grouped by industry, a page-by-page viewer for the brand manuals they designed, services with their Meta certification, packages, 20 client brands, vertical client videos and the team. The logo builds itself on load and every contact button opens WhatsApp to book a meeting. The final content was baked into a pre-rendered static build that the agency's IT uploaded to logikmkt.com, where it replaced the Wix site.",
     technologies: [
       "Angular",
       "TypeScript",
       "Node.js",
       "Express",
       "PostgreSQL",
-      "JWT",
+      "SSG",
       "SEO"
     ],
     cover: "assets/projects/logik/cover.webp",
     logo: "/projects/cards/logik.webp",
+    preview: "/projects/previews/logik.webp",
     gallery: [
       "projects/mockups/logik/ss1.webp",
       "projects/mockups/logik/ss2.webp",
@@ -47,8 +48,8 @@ export const DEVELOPMENT_PROJECTS: DevelopmentProject[] = [
       accent: "#4a4a4a",
       dark: "#141012"
     },
-    website: "https://logik-marketing.vercel.app/",
-    github: ""
+    website: "https://www.logikmkt.com/",
+    github: "https://github.com/BrunoDunay/Logik"
   },
   {
     id: "uia",

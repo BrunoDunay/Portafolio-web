@@ -17,13 +17,13 @@ const ES: Record<string, DevText & DesignText> = {
   // ---------------------------------------------------------------- desarrollo
   logik: {
     title: 'Sitio de Logik Marketing',
-    type: 'Sitio para cliente',
+    type: 'Sitio para cliente · En producción',
     shortDescription:
-      'Sitio nuevo de una agencia de marketing digital de Aguascalientes: resultados de campañas en gráficas, las publicaciones de sus clientes como en Instagram, paquetes, videos y contacto por WhatsApp.',
+      'Sitio en línea de una agencia de marketing digital de Aguascalientes: resultados de campañas en gráficas, 90 publicaciones reales de sus clientes como en Instagram, manuales de marca, paquetes, videos y reuniones por WhatsApp.',
     problem:
       'Logik Marketing maneja redes y anuncios de más de 70 marcas, pero su sitio en Wix tenía un estilo distinto en cada sección, escondía los precios dentro de imágenes y no podía mostrar el trabajo ni los resultados de la agencia.',
     solution:
-      'Propuse el rediseño con un prototipo funcionando y cerré el contrato. Está hecho en Angular con render en servidor, sobre una API en Express y PostgreSQL, con un panel para editar cada sección. El logo se arma solo al cargar, los resultados de campañas son gráficas dibujadas en código, las publicaciones de clientes y los manuales de marca se recorren como en Instagram, y cada botón de contacto abre WhatsApp con un mensaje listo. Se entregó como versión estática que la agencia publica en su propio dominio.',
+      'Propuse el rediseño con un prototipo funcionando y cerré el contrato. La agencia revisó cada ronda en una versión en línea con panel de administración (API en Express y PostgreSQL) mientras cargábamos su material real: resultados de campañas de sus clientes en gráficas dibujadas en código, 90 publicaciones de Instagram y Facebook por giro, un visor página por página de los manuales de marca que diseñaron, servicios con su certificación de Meta, paquetes, 20 marcas, videos verticales de clientes y el equipo. El logo se arma solo al cargar y cada botón de contacto abre WhatsApp para agendar una reunión. El contenido final se integró en una versión estática prerenderizada que el encargado de sistemas de la agencia subió a logikmkt.com, donde reemplazó al sitio de Wix.',
   },
   uia: {
     title: 'Sitio de la Universidad Internacional',

@@ -29,7 +29,6 @@
 - `referencia/`: videos de referencia de terceros, fuera de git.
 - **Logik Marketing (8 dic 2026):** primer proyecto de `development-projects.ts` (cliente con contrato firmado). Capturas en
   `public/projects/mockups/logik/` (10, 1440×810, tomadas del sitio publicado con Playwright y sin barra de desplazamiento).
-  Sin `quality` (solo 10 pruebas y sin CI) ni GitHub (el repo `BrunoDunay/Logik` es privado). **Pendiente:** cuando
-  `logikmkt.com` apunte al sitio nuevo, cambiar `website` de `https://logik-marketing.vercel.app/` a `https://www.logikmkt.com/`.
-  No está en `FEATURED` del inicio. Tarjeta: fondo blanco con el logo oscuro y **sin `preview`** (Bruno no quiere la landing
-  en la tarjeta; es la excepción a "al agregar un proyecto, sacar también su preview").
+  Sin `quality` (solo 10 pruebas y sin CI). En producción en https://www.logikmkt.com/ (versión estática); repo `BrunoDunay/Logik`
+  público desde el 9 dic 2026. Tarjeta: fondo blanco con el logo y la landing en `preview` al hacer hover (9 dic, a pedido de Bruno).
+  La descripción cuenta lo que se entregó: revisión con panel, contenido final en una versión estática que subió sistemas de Logik. No está en `FEATURED` del inicio.
