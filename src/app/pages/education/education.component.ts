@@ -40,7 +40,7 @@ export class EducationComponent {
     },
     {
       key: 'master',
-      name: 'Universidad Internacional de Aguascalientes',
+      name: 'Instituto Internacional de Aguascalientes',
       years: '2025 – 2026',
       logo: '/education/universidad-internacional.webp',
       color: '#c9a84a',
